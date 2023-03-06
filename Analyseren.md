@@ -1,1 +1,3 @@
 # Analyseren
+Het eerste wat ik heb gedaan is de opdracht analyseren.
+Voor deze opdracht moesten we een squad-page maken met een groepje van 4. In de eerste week moeten we een design kiezen voor iedereen uit het groepje waar diegene aan gaat werken. In de tweede week hebben we dus in totaal 4 pagina's staan en moeten we met ons groepje kiezen welke pagina de pagina van ons groepje gaat worden. Vervolgens wordt die website gepresenteerd op de laatste vrijdag.
