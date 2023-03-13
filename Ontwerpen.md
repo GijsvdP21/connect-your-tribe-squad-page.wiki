@@ -18,3 +18,9 @@ Een overzichtspagina met de verschillende hobby's van members.
 
 ![image](https://user-images.githubusercontent.com/112858394/223073491-074b1771-b4e4-43c8-b7b3-5b514168cc55.png)
 Een squad-page gebaseerd op de favoriete kleur van de leden.
+
+Na het maken van deze schetsen heb ik er samen met mijn groepje voor gekozen om de squad-page met de carrousel te maken.
+
+
+
+Na er bij de bouwfase achter te zijn gekomen dat deze schets toch iets te moeilijk is om te realiseren heb ik besloten een nieuwe schets te maken ditmaal heb ik hem alleen in figma gemaakt. 
