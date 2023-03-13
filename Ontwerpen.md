@@ -24,3 +24,5 @@ Na het maken van deze schetsen heb ik er samen met mijn groepje voor gekozen om 
 
 
 Na er bij de bouwfase achter te zijn gekomen dat deze schets toch iets te moeilijk is om te realiseren heb ik besloten een nieuwe schets te maken ditmaal heb ik hem alleen in figma gemaakt. 
+![image](https://user-images.githubusercontent.com/112858394/224682470-0d152246-63c5-464d-89e2-87553c668c25.png)
+
