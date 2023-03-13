@@ -1,1 +1,12 @@
 # bouwen
+
+Voor de bouwfase heb ik eerst gekeken naar de eerdere code die ik heb gebruikt voor andere opdrachten. Ik ben gaan kijken naar welke code ik had gebruikt bij de your-tribe-profile-card, omdat ik daar een carrousel had gemaakt. ik weet nog dat ik toen de code gewoon 1 op 1 heb gekopieerd van het internet. Inmiddels heb ik wat meer kennis van JavaScript dus misschien dat ik wel uit de code kon halen hoe mijn carrousel toen werkte. Na hier wat tijd in gestopt te hebben kwam ik nog niet echt verder en besloot ik om eerst maar gewoon te gaan bouwen. Ik begon met het maken van een kaartje. Toen ik het design van een kaartje had afgerond heb ik de gegevens van iedereen uit de API ingeladen. Op dat moment werd mijn hele design weer een rommeltje en moest ik daar weer opnieuw mee aan de gang. 
+![image](https://user-images.githubusercontent.com/112858394/224685169-e582e9f3-6300-4c56-81b1-5ace3f93dd5a.png)
+
+Vervolgens heb ik ervoor gezorgd dat dit design weer in orde was en kon ik verder aan het maken van een carrousel. Nadat ik nog wat langer hier mee bezig was geweest besloot ik dat een carrousel voor mij niet haalbaar was. Toen ben ik opnieuw gaan schetsen. Na het maken van een nieuwe schets die al veelal leek op de website die ik al had staan, maar met nog een paar extra features, ben ik me meer gaan richten op specifieke onderdelen. Ik had in mijn schets al een knop voor de andere squads, maar die werkten nog helemaal niet, dus dat is het eerste waar ik mee bezig ben geweest en met wat hulp van Tom en zijn code is mij dat ook gelukt. Het laatste waar ik voor mijn eigen website mee bezig ben geweest is een zoekbalk toevoegen. Dat is ook gelukt alleen was dat op woensdag en daarna moesten we een gezamenlijke squad-page kiezen en toen hebben we die van Ralph gekozen en heb ik de styling van mijn zoekbalk maar laten gaan. Ook werkte mijn pop-up wel, maar die zag er qua styling ook nog niet perfect uit. Dit was mijn laatste versie: 
+![image](https://user-images.githubusercontent.com/112858394/224689668-08d62644-eb24-41ed-9ca2-63df740977de.png)
+
+
+Voor de pagina van Ralph heb ik geholpen met het toevoegen een zoekbalk op zijn website en ik heb ook meegedacht over het design. Ook heb ik nog de favoriete kleur uit de API geïmplementeerd in zijn website.
+![image](https://user-images.githubusercontent.com/112858394/224691268-153b8905-8928-4876-81f4-26cb6474263d.png)
+
